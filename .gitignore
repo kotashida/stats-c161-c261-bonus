@@ -1,0 +1,14 @@
+# Submission archive & course prompt
+*.zip
+Bonus_Project.docx
+
+# Local helper / scratch scripts
+build-variants.cjs
+fix.cjs
+_raw/
+
+# OS & environment
+.DS_Store
+Thumbs.db
+.env
+node_modules/
